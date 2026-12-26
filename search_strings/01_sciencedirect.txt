@@ -1,0 +1,81 @@
+Source: ScienceDirect
+Search version: 3.1c
+Search date: 11 December 2026
+Where the text goes: the box “Title, abstract or author-specified keywords”
+Number of searches: 25
+Note: ScienceDirect refuses the asterisk and allows eight Boolean connectors per box, so the 25 searches are a short version of search version 3.1c.
+
+=== Search 1 of 25. AI or robot word AND moral concern word ===
+(robot OR android OR AI OR "artificial intelligence") AND ("moral patient" OR "moral patiency" OR "moral status" OR "moral standing" OR "moral circle")
+
+=== Search 2 of 25. AI or robot word AND moral concern word ===
+(robot OR android OR AI OR "artificial intelligence") AND ("moral consideration" OR "moral concern" OR "moral worth" OR "moral treatment" OR "moral regard")
+
+=== Search 3 of 25. AI or robot word AND moral concern word ===
+(robot OR android OR AI OR "artificial intelligence") AND ("mind perception" OR "perceived mind" OR "mind attribution" OR "consciousness attribution" OR "moral inclusion")
+
+=== Search 4 of 25. AI or robot word AND moral concern word ===
+(robot OR android OR AI OR "artificial intelligence") AND (empathy OR sympathy OR compassion OR pity OR "personal distress")
+
+=== Search 5 of 25. AI or robot word AND moral concern word ===
+(robot OR android OR AI OR "artificial intelligence") AND ("feel sorry" OR "felt sorry" OR "empathic concern" OR Milgram OR mistreated)
+
+=== Search 6 of 25. AI or robot word AND moral concern word ===
+(chatbot OR "language model" OR "virtual agent" OR "conversational agent") AND ("moral patient" OR "moral patiency" OR "moral status" OR "moral standing" OR "moral circle")
+
+=== Search 7 of 25. AI or robot word AND moral concern word ===
+(chatbot OR "language model" OR "virtual agent" OR "conversational agent") AND ("moral consideration" OR "moral concern" OR "moral worth" OR "moral treatment" OR "moral regard")
+
+=== Search 8 of 25. AI or robot word AND moral concern word ===
+(chatbot OR "language model" OR "virtual agent" OR "conversational agent") AND ("mind perception" OR "perceived mind" OR "mind attribution" OR "consciousness attribution" OR "moral inclusion")
+
+=== Search 9 of 25. AI or robot word AND moral concern word ===
+(chatbot OR "language model" OR "virtual agent" OR "conversational agent") AND (empathy OR sympathy OR compassion OR pity OR "personal distress")
+
+=== Search 10 of 25. AI or robot word AND moral concern word ===
+(chatbot OR "language model" OR "virtual agent" OR "conversational agent") AND ("feel sorry" OR "felt sorry" OR "empathic concern" OR Milgram OR mistreated)
+
+=== Search 11 of 25. AI or robot word AND moral concern word ===
+("artificial agent" OR "virtual character" OR "virtual human" OR "digital mind") AND ("moral patient" OR "moral patiency" OR "moral status" OR "moral standing" OR "moral circle")
+
+=== Search 12 of 25. AI or robot word AND moral concern word ===
+("artificial agent" OR "virtual character" OR "virtual human" OR "digital mind") AND ("moral consideration" OR "moral concern" OR "moral worth" OR "moral treatment" OR "moral regard")
+
+=== Search 13 of 25. AI or robot word AND moral concern word ===
+("artificial agent" OR "virtual character" OR "virtual human" OR "digital mind") AND ("mind perception" OR "perceived mind" OR "mind attribution" OR "consciousness attribution" OR "moral inclusion")
+
+=== Search 14 of 25. AI or robot word AND moral concern word ===
+("artificial agent" OR "virtual character" OR "virtual human" OR "digital mind") AND (empathy OR sympathy OR compassion OR pity OR "personal distress")
+
+=== Search 15 of 25. AI or robot word AND moral concern word ===
+("artificial agent" OR "virtual character" OR "virtual human" OR "digital mind") AND ("feel sorry" OR "felt sorry" OR "empathic concern" OR Milgram OR mistreated)
+
+=== Search 16 of 25. Phrase that names the AI or robot ===
+"robot rights" OR "AI rights" OR "machine rights" OR "robot welfare" OR "AI welfare" OR "robot suffering" OR "AI suffering" OR "AI sentience" OR "robot abuse"
+
+=== Search 17 of 25. Robot or agent word AND abuse word ===
+(robot OR android OR chatbot OR "virtual agent") AND (abuse OR abusive OR mistreatment OR aggression OR violence)
+
+=== Search 18 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("switching off" OR sentience OR harmed) AND (participant OR experiment)
+
+=== Search 19 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("switch off" OR sentient OR hurt) AND (participant OR experiment)
+
+=== Search 20 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("shut down" OR personhood OR harming) AND (participant OR experiment)
+
+=== Search 21 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("moral dilemma" OR "moral judgment" OR bullying) AND (participant OR experiment)
+
+=== Search 22 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("moral judgement" OR "morally wrong" OR "electric shock") AND (participant OR experiment)
+
+=== Search 23 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND (prosocial OR donation OR "bystander intervention") AND (participant OR experiment)
+
+=== Search 24 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("empathic response" OR "destructive behavior" OR "verbal abuse") AND (participant OR experiment)
+
+=== Search 25 of 25. AI or robot word AND harm word AND study word ===
+(robot OR AI OR "artificial intelligence" OR chatbot) AND ("legal rights" OR torture OR cruelty) AND (participant OR experiment)

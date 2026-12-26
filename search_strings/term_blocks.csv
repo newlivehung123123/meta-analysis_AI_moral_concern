@@ -1,0 +1,329 @@
+block,number,term
+A,1,robot*
+A,2,androids
+A,3,humanoid*
+A,4,chatbot*
+A,5,chat bot*
+A,6,chatterbot*
+A,7,bot
+A,8,bots
+A,9,AI
+A,10,AIs
+A,11,LLM
+A,12,LLMs
+A,13,GPT
+A,14,ChatGPT
+A,15,Alexa
+A,16,Siri
+A,17,Replika
+A,18,artificial intelligence*
+A,19,artificial agent*
+A,20,artificial entit*
+A,21,artificial being*
+A,22,artificial mind*
+A,23,artificial system*
+A,24,artificial companion*
+A,25,artificial creature*
+A,26,artificial life
+A,27,artificial person*
+A,28,artificial consciousness
+A,29,artificial sentience
+A,30,artificial human*
+A,31,artificial pet*
+A,32,autonomous agent*
+A,33,virtual agent*
+A,34,embodied agent*
+A,35,conversational agent*
+A,36,social agent*
+A,37,intelligent agent*
+A,38,software agent*
+A,39,computer agent*
+A,40,machine agent*
+A,41,nonhuman agent*
+A,42,non-human agent*
+A,43,digital agent*
+A,44,virtual human*
+A,45,virtual character*
+A,46,virtual being*
+A,47,virtual assistant*
+A,48,virtual pet*
+A,49,virtual creature*
+A,50,virtual companion*
+A,51,digital human*
+A,52,digital being*
+A,53,digital mind*
+A,54,digital assistant*
+A,55,digital pet*
+A,56,digital companion*
+A,57,electronic pet*
+A,58,voice assistant*
+A,59,smart speaker*
+A,60,language model*
+A,61,intelligent machine*
+A,62,thinking machine*
+A,63,conscious machine*
+A,64,sentient machine*
+A,65,social machine*
+A,66,machine consciousness
+A,67,machine sentience
+A,68,machine mind*
+A,69,computer character*
+A,70,computer partner*
+A,71,nonhuman entit*
+A,72,non-human entit*
+A,73,Tamagotchi*
+A,74,Furby
+A,75,AIBO
+A,76,Pleo
+A,77,android robot*
+B1,1,moral patien*
+B1,2,moral status
+B1,3,moral standing
+B1,4,moral circle*
+B1,5,moral worth
+B1,6,moral regard
+B1,7,moral inclusion
+B1,8,moral exclusion
+B1,9,moral treatment
+B1,10,moral care
+B1,11,moral protection*
+B1,12,moral expansiveness
+B1,13,ethical status
+B1,14,ethical standing
+B1,15,robot rights
+B1,16,rights of robots
+B1,17,rights for robots
+B1,18,AI rights
+B1,19,rights of AI
+B1,20,rights for AI
+B1,21,machine rights
+B1,22,rights of machines
+B1,23,rights for machines
+B1,24,robot welfare
+B1,25,AI welfare
+B1,26,machine welfare
+B1,27,model welfare
+B1,28,welfare of robots
+B1,29,welfare of AI
+B1,30,attribution of consciousness
+B1,31,attributions of consciousness
+B1,32,consciousness attribution*
+B1,33,mind perception
+B1,34,perceived mind
+B1,35,perception of mind
+B1,36,perceptions of mind
+B1,37,mind attribution*
+B1,38,attribution of mind
+B1,39,attributions of mind
+B1,40,attributed mind
+B1,41,attributing mind
+B1,42,mind ascription
+B1,43,ascription of mind
+B1,44,experience and agency
+B1,45,agency and experience
+B1,46,agency and patiency
+B1,47,attributed experience
+B1,48,capacity for experience
+B1,49,capacity to feel
+B1,50,ability to feel
+B1,51,capacity to suffer
+B1,52,capacity for suffering
+B1,53,ability to suffer
+B1,54,capable of suffering
+B1,55,robot suffering
+B1,56,AI suffering
+B1,57,machine suffering
+B1,58,artificial suffering
+B1,59,digital suffering
+B1,60,feel sorry
+B1,61,felt sorry
+B1,62,feeling sorry
+B1,63,personal distress
+B1,64,empathic distress
+B1,65,mistreat*
+B1,66,Milgram
+B1,67,empathic concern
+B1,68,empathy for
+B1,69,empathy toward
+B1,70,empathy towards
+B1,71,empathize with
+B1,72,empathise with
+B1,73,empathized with
+B1,74,empathised with
+B1,75,empathizing with
+B1,76,empathising with
+B1,77,sympathy for
+B1,78,sympathy toward
+B1,79,sympathy towards
+B1,80,feel sympathy
+B1,81,felt sympathy
+B1,82,compassion for
+B1,83,compassion toward
+B1,84,compassion towards
+B1,85,pity for
+B1,86,feel pity
+B1,87,felt pity
+B1,88,robot abuse
+B1,89,abus* robot*
+B1,90,abuse of robot*
+B1,91,abuse toward* robot*
+B1,92,abuse against robot*
+B1,93,abus* chatbot*
+B1,94,abuse of chatbot*
+B1,95,abuse of virtual agent*
+B1,96,abuse of conversational agent*
+B1,97,violence against robot*
+B1,98,violence toward* robot*
+B1,99,violence against AI
+B1,100,violence toward* AI
+B1,101,aggression toward* robot*
+B1,102,aggression against robot*
+B1,103,moral consideration
+B1,104,moral concern
+B1,105,kill the robot
+B1,106,killing the robot
+B1,107,killed the robot
+B1,108,kill a robot
+B1,109,killing a robot
+B1,110,destroy the robot
+B1,111,destroying the robot
+B1,112,destroyed the robot
+B1,113,destroy a robot
+B1,114,destroying a robot
+B1,115,hit the robot
+B1,116,hitting the robot
+B1,117,hit a robot
+B1,118,hitting a robot
+B1,119,switch off the robot
+B1,120,switching off the robot
+B1,121,turn off the robot
+B1,122,turning off the robot
+B1,123,unplug the robot
+B1,124,unplugging the robot
+B2,1,moral* wrong*
+B2,2,wrongness
+B2,3,impermissib*
+B2,4,moral judg*
+B2,5,moral dilemma*
+B2,6,legal rights
+B2,7,legal personhood
+B2,8,legal person*
+B2,9,personhood
+B2,10,harming
+B2,11,harmed
+B2,12,hurting
+B2,13,hurt
+B2,14,smash*
+B2,15,switch* off
+B2,16,turn* off
+B2,17,shut* down
+B2,18,shutdown
+B2,19,power* off
+B2,20,throw* away
+B2,21,helping behavio*
+B2,22,costly help*
+B2,23,protective behavio*
+B2,24,willing to help
+B2,25,willingness to help
+B2,26,willing to protect
+B2,27,willingness to protect
+B2,28,remorse
+B2,29,sentien*
+B2,30,machine consciousness
+B2,31,artificial consciousness
+B2,32,conscious machine*
+B2,33,conscious AI
+B2,34,conscious robot*
+B2,35,AI consciousness
+B2,36,robot consciousness
+B2,37,moral right*
+B2,38,moral obligation*
+B2,39,moral dut*
+B2,40,moral significance
+B2,41,moral relevance
+B2,42,morally relevant
+B2,43,morally significant
+B2,44,ethical treatment
+B2,45,electronic person*
+B2,46,perceived experience
+B2,47,mental state attribution*
+B2,48,attribution of mental states
+B2,49,feel pain
+B2,50,feeling pain
+B2,51,feels pain
+B2,52,able to suffer
+B2,53,maltreat*
+B2,54,bully*
+B2,55,cruel*
+B2,56,tortur*
+B2,57,electric shock*
+B2,58,abusive behavio*
+B2,59,verbal abuse
+B2,60,verbally abus*
+B2,61,behavio* aggression
+B2,62,aggressive behavio*
+B2,63,aggression toward*
+B2,64,aggression against
+B2,65,physical aggression
+B2,66,verbal aggression
+B2,67,kicking
+B2,68,kicked
+B2,69,destructive behavio*
+B2,70,trolley problem
+B2,71,trolley problems
+B2,72,trolley dilemma*
+B2,73,bystander intervention*
+B2,74,willingness to donate
+B2,75,willing to donate
+B2,76,donation behavio*
+B2,77,donate money
+B2,78,donated money
+B2,79,donating money
+B2,80,morally permissible
+B2,81,moral permissibility
+B2,82,permissibility judgment*
+B2,83,permissibility judgement*
+B2,84,prosocial toward*
+B2,85,prosocial behavio* toward*
+B2,86,prosocial consideration*
+B2,87,prosociality toward*
+B2,88,empathic response*
+C,1,participant*
+C,2,between-subject*
+C,3,within-subject*
+C,4,between-participant*
+C,5,within-participant*
+C,6,mixed design
+C,7,factorial
+C,8,vignette*
+C,9,conjoint
+C,10,random assign*
+C,11,randomly assign*
+C,12,random allocation
+C,13,online study
+C,14,user study
+C,15,user studies
+C,16,MTurk
+C,17,Mechanical Turk
+C,18,Prolific
+C,19,study 1
+C,20,study 2
+C,21,two studies
+C,22,three studies
+C,23,four studies
+C,24,five studies
+C,25,preregistered
+C,26,pre-registered
+C,27,experiment 1
+C,28,experiment 2
+C,29,two experiments
+C,30,three experiments
+C,31,four experiments
+C,32,five experiments
+C,33,online experiment*
+C,34,lab experiment*
+C,35,field experiment*
+C,36,survey experiment*
+C,37,year olds
+C,38,year old children
+C,39,children aged
