@@ -1,5 +1,5 @@
 {
-  "title": "What makes people give moral concern to an AI system, and does moral concern follow welfare? Protocol and search strings, release 1",
+  "title": "What makes people give moral concern to an AI system, and does moral concern follow welfare? Protocol, search strings and screening prompts, release 2",
   "upload_type": "publication",
   "publication_type": "other",
   "creators": [
@@ -9,9 +9,9 @@
   ],
   "license": "mit",
   "access_right": "open",
-  "version": "1.0",
+  "version": "2.0",
   "language": "eng",
-  "description": "<p>Release 1 of a systematic review and meta-analysis on which features of artificial intelligence (AI) systems raise the moral concern people give to AI systems, and whether moral concern follows welfare. The release holds the protocol and the exact search strings for the 18 sources searched in December 2026.</p>",
+  "description": "<p>Release 2 of a systematic review and meta-analysis on which features of artificial intelligence (AI) systems raise the moral concern people give to AI systems, and whether moral concern follows welfare. The release holds the protocol, the exact search strings for the 18 sources searched in December 2026, and the prompts, the exact model versions and the settings for title and abstract screening by two language models. The release is dated before the validation of the screening.</p>",
   "keywords": [
     "artificial intelligence",
     "moral concern",
@@ -19,6 +19,8 @@
     "meta-analysis",
     "systematic review",
     "protocol",
-    "search strategy"
+    "search strategy",
+    "title and abstract screening",
+    "large language models"
   ]
 }

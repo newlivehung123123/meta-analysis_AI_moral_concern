@@ -1,0 +1,6 @@
+{"type": "object",
+ "properties": {
+  "rationale": {"type": "string"},
+  "decision": {"type": "string", "enum": ["include", "exclude", "unsure"]},
+  "reason_code": {"type": "string", "enum": ["I1", "I2", "E1", "E2", "E3", "E4", "E5", "E6", "U1", "U2"]}},
+ "required": ["rationale", "decision", "reason_code"]}

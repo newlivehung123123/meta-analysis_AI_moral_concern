@@ -2,15 +2,19 @@
 
 The repository holds the files of a systematic review and meta-analysis by Jason Hung. The review asks which features of artificial intelligence (AI) systems raise the moral concern people give to AI systems, and whether moral concern follows welfare.
 
-Release 1, dated 26 December 2026, holds the protocol and the search strings. The review is not registered in any registry. Dated releases of the repository fix the plan of the review at five points, and Table 1 of the protocol lists the five points.
+Release 1, dated 26 December 2026, holds the protocol and the search strings. Release 2, dated 26 December 2026, adds the instructions to the language models for title and abstract screening, the exact model versions and the settings, and updates the protocol. Section 4 of the protocol of release 2 lists every change. The review is not registered in any registry. Dated releases of the repository fix the plan of the review at five points, and Table 1 of the protocol lists the five points.
 
-### Files in release 1
+### Files in release 2
 
 | File or folder | Content |
 |---|---|
-| [protocol/protocol_release_1.pdf](protocol/protocol_release_1.pdf) | The protocol as a PDF file |
-| [protocol/protocol_release_1.docx](protocol/protocol_release_1.docx) | The protocol as a Word file, with the same text |
-| [protocol/protocol_release_1.md](protocol/protocol_release_1.md) | The protocol as a plain text file, with the same text |
+| [protocol/protocol_release_2.pdf](protocol/protocol_release_2.pdf) | The current protocol as a PDF file |
+| [protocol/protocol_release_2.docx](protocol/protocol_release_2.docx) | The current protocol as a Word file, with the same text |
+| [protocol/protocol_release_2.md](protocol/protocol_release_2.md) | The current protocol as a plain text file, with the same text |
+| [protocol/protocol_release_1.pdf](protocol/protocol_release_1.pdf) | The protocol of release 1, unchanged, also kept as [docx](protocol/protocol_release_1.docx) and [md](protocol/protocol_release_1.md) |
+| [screening_prompts/models_and_settings.md](screening_prompts/models_and_settings.md) | The models, the versions and the settings for both rounds of screening |
+| [screening_prompts/round_1](screening_prompts/round_1) | The instructions, the record form, the answer format and the full requests of round 1 |
+| [screening_prompts/round_2](screening_prompts/round_2) | The instructions, the record form, the answer format and the full requests of round 2 |
 | [search_strings](search_strings) | The exact search text for every source, search version 3.1c |
 | [search_strings/term_blocks.csv](search_strings/term_blocks.csv) | The terms of the four blocks A, B1, B2 and C |
 | [search_strings/japanese_terms.csv](search_strings/japanese_terms.csv) | The Japanese terms of the CiNii Research search, with the English meaning |
@@ -42,10 +46,10 @@ The formula of search version 3.1c is A AND (B1 OR (B2 AND C)). Block A holds AI
 
 For dblp and arXiv, a program applied the formula to a local copy of the metadata, so no search text was sent to a website. The OATD pieces 50 and 51 ran as eight smaller pieces, listed in [17b_oatd_pieces_50_and_51.txt](search_strings/17b_oatd_pieces_50_and_51.txt).
 
-### Not in release 1
+### Not in release 2
 
-Release 1 holds no records from the databases, no abstracts, no screening decisions and no model prompts. The prompts, the model versions and the settings follow in release 2. Section 21 of the protocol lists the points which are still open.
+Release 2 holds no records from the databases, no abstracts, no screening decisions and no labels of the author. The prompts, the model versions and the settings for full-text screening, data extraction and the coding of feature cards follow in a later release, before the first run of each task. Section 21 of the protocol of release 2 lists the points which are still open.
 
 ### Licence
 
-The repository carries the MIT licence in the file [LICENSE](LICENSE). The licence of the later data files is an open point in section 21 of the protocol.
+The repository carries the MIT licence in the file [LICENSE](LICENSE). The licence of the later data files is an open point in section 21 of the protocol of release 2.

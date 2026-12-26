@@ -1,0 +1,4 @@
+<record>
+<title>{title}</title>
+<abstract>{abstract}</abstract>
+</record>

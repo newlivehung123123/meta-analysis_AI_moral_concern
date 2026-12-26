@@ -1,0 +1,47 @@
+{
+ "type": "object",
+ "properties": {
+  "rationale": {
+   "type": "string"
+  },
+  "q1_people": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no",
+    "unclear"
+   ]
+  },
+  "q2_ai_target": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no",
+    "unclear"
+   ]
+  },
+  "q3_versions": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no",
+    "unclear"
+   ]
+  },
+  "q4_moral_concern": {
+   "type": "string",
+   "enum": [
+    "yes",
+    "no",
+    "unclear"
+   ]
+  }
+ },
+ "required": [
+  "rationale",
+  "q1_people",
+  "q2_ai_target",
+  "q3_versions",
+  "q4_moral_concern"
+ ]
+}

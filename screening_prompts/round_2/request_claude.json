@@ -1,0 +1,72 @@
+{
+  "model": "claude-sonnet-5-6",
+  "max_tokens": 6000,
+  "system": [
+    {
+      "type": "text",
+      "text": "{text of instructions.txt}",
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": "{record_template.txt with the title and the abstract of the record}"
+    }
+  ],
+  "output_config": {
+    "format": {
+      "type": "json_schema",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rationale": {
+            "type": "string"
+          },
+          "q1_people": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unclear"
+            ]
+          },
+          "q2_ai_target": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unclear"
+            ]
+          },
+          "q3_versions": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unclear"
+            ]
+          },
+          "q4_moral_concern": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unclear"
+            ]
+          }
+        },
+        "required": [
+          "rationale",
+          "q1_people",
+          "q2_ai_target",
+          "q3_versions",
+          "q4_moral_concern"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "model": "claude-haiku-5-5",
+  "max_tokens": 800,
+  "system": [
+    {
+      "type": "text",
+      "text": "{text of instructions.txt}",
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "content": "{record_template.txt with the title and the abstract of the record}"
+    }
+  ],
+  "output_config": {
+    "format": {
+      "type": "json_schema",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rationale": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "include",
+              "exclude",
+              "unsure"
+            ]
+          },
+          "reason_code": {
+            "type": "string",
+            "enum": [
+              "I1",
+              "I2",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "U1",
+              "U2"
+            ]
+          }
+        },
+        "required": [
+          "rationale",
+          "decision",
+          "reason_code"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}
